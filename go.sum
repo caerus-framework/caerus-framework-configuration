@@ -1,7 +1,7 @@
 github.com/caerus-framework/caerus-framework v0.0.14 h1:/nhggDV1sYV0t5Z2AriEBuyS2yrxyx3+4pRXgolx2h4=
 github.com/caerus-framework/caerus-framework v0.0.14/go.mod h1:i5ULoXGv8zRUJVrYJG9VBtgWBK4hZ8O31g9pk1s47qI=
-github.com/caerus-framework/caerus-framework-logs v0.0.12 h1:bCVgJyGMv/Z1NmnuBhW/G9lXMF47Ok56qLI39vTMkLc=
-github.com/caerus-framework/caerus-framework-logs v0.0.12/go.mod h1:cZiazIOxswqp30vFzbIbiWkqw+oumGhqiRBFA+rctMM=
+github.com/caerus-framework/caerus-framework-logs v0.0.13 h1:zp07HFYhmrDqt6vhurJYwlNG1UnL2bAfriDd/kjOTh4=
+github.com/caerus-framework/caerus-framework-logs v0.0.13/go.mod h1:/mua7SyTMQHNQ4HgzwD7c7PLQAbOKXy4aP2CrTTc6qI=
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
 github.com/fsnotify/fsnotify v1.10.1 h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=
 github.com/fsnotify/fsnotify v1.10.1/go.mod h1:TLheqan6HD6GBK6PrDWyDPBaEV8LspOxvPSjC+bVfgo=

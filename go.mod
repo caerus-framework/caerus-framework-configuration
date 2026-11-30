@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/caerus-framework/caerus-framework v0.0.14
-	github.com/caerus-framework/caerus-framework-logs v0.0.12
+	github.com/caerus-framework/caerus-framework-logs v0.0.13
 	github.com/fsnotify/fsnotify v1.10.1
 	gopkg.in/yaml.v3 v3.0.1
 )
